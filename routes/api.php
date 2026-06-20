@@ -5,7 +5,6 @@ use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Api\TodoController;
 
 // Sanctum-protected routes
-date_default_timezone_set('UTC');
 Route::middleware('auth:sanctum')->group(function () {
     Route::apiResource('todos', TodoController::class);
 });

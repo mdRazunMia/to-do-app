@@ -31,6 +31,7 @@
                             </span>
                         </td>
                         <td class="py-2 sm:py-2 px-2 sm:px-4 text-center space-x-1 sm:space-x-2">
+                            <a href="{{ route('todos.show', $todo) }}" class="inline-block bg-blue-400 hover:bg-blue-500 text-white font-semibold px-3 sm:px-4 py-1 rounded-lg shadow transition text-xs sm:text-sm">View</a>
                             <a href="{{ route('todos.edit', $todo) }}" class="inline-block bg-yellow-400 hover:bg-yellow-500 text-gray-900 font-semibold px-3 sm:px-4 py-1 rounded-lg shadow transition text-xs sm:text-sm">Edit</a>
                             <form action="{{ route('todos.destroy', $todo) }}" method="POST" class="inline-block">
                                 @csrf
